@@ -10,7 +10,7 @@ public class Orders {
 	private String orderDate;
 	private Double orderTotal;
 	private Integer daId;
-	private Integer orderState;
+	private String orderState;
 	
 	//多对一
 	private Business business;
@@ -56,10 +56,10 @@ public class Orders {
 	public void setDaId(Integer daId) {
 		this.daId = daId;
 	}
-	public Integer getOrderState() {
+	public String getOrderState() {
 		return orderState;
 	}
-	public void setOrderState(Integer orderState) {
+	public void setOrderState(String orderState) {
 		this.orderState = orderState;
 	}
 	public Business getBusiness() {

@@ -12,13 +12,13 @@ import org.apache.ibatis.annotations.Update;
 @Mapper
 public interface OrdersMapper {
 
-	@Insert("insert into orders(userId,businessId,orderDate,orderTotal,daId,orderState) values(#{userId},#{businessId},#{orderDate},#{orderTotal},#{daId},0)")
+	@Insert("insert into orders(userId,businessId,orderDate,orderTotal,daId,orderState) values(#{userId},#{businessId},#{orderDate},#{orderTotal},#{daId},'notpay')")
 	@Options(useGeneratedKeys=true,keyProperty="orderId",keyColumn="orderId")
 	public int saveOrders(Orders orders);
 	
 	public Orders getOrdersById(Integer orderId);
 	public List<Orders> listOrdersByUserId(String userId);
 
-	@Update("update orders set orderState = 1 where orderId=#{orderId}")
+	@Update("update orders set orderState = 'paid' where orderId=#{orderId}")
 	public int turnOrderState(Integer orderId);
 }
