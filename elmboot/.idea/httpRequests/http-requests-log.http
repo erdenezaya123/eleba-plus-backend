@@ -1,0 +1,70 @@
+GET http://localhost:8080/BVirtualWallet/BusinessId
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2024-10-27T214645.200.json
+
+###
+
+POST http://localhost:8080/VirtualWallet/FromWalletId
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2024-10-27T214632.500.json
+
+###
+
+POST http://localhost:8080/VirtualWallet/ToWalletId
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2024-10-27T214626.500.json
+
+###
+
+GET http://localhost:8080/VirtualWallet/UserId
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2024-10-27T214619.200.json
+
+###
+
+GET http://localhost:8080/VirtualWallet/WalletId
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2024-10-27T214613.200.json
+
+###
+
+GET http://localhost:8080/VirtualWallet/WalletId
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2024-10-27T214535.200.json
+
+###
+
+GET http://localhost:8080/VirtualWalletTransaction/WalletId
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2024-10-27T214425.200.json
+
+###
+

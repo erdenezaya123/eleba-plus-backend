@@ -694,7 +694,7 @@
     </collation>
     <schema id="199" parent="1" name="elm">
       <Current>1</Current>
-      <LastIntrospectionLocalTimestamp>2024-10-27.04:12:03</LastIntrospectionLocalTimestamp>
+      <LastIntrospectionLocalTimestamp>2024-10-27.11:54:18</LastIntrospectionLocalTimestamp>
       <CollationName>utf8_general_ci</CollationName>
     </schema>
     <schema id="200" parent="1" name="information_schema">
@@ -1217,7 +1217,7 @@
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <index id="297" parent="215" name="walletId">
+    <index id="297" parent="215" name="virtualwallettransaction_ibfk_1">
       <ColNames>walletId</ColNames>
       <Type>btree</Type>
     </index>

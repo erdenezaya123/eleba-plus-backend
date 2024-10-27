@@ -18,8 +18,8 @@ public class BVirtualWalletController {
     private BVirtualWalletService bVirtualWalletService;
 
     @GetMapping("/BusinessId")
-    public CommonResult<BVirtualWallet> getVirtualWalletByBusinessId(BVirtualWallet bVirtualWallet){
-        return new CommonResult(200,"success",bVirtualWalletService.getVirtualWalletByBusinessId(bVirtualWallet.getBusinessId()));
+    public CommonResult<BVirtualWallet> getVirtualWalletByBusinessId(BVirtualWallet bVirtualWallet) {
+        return new CommonResult(200, "success", bVirtualWalletService.getVirtualWalletByBusinessId(bVirtualWallet.getBusinessId()));
     }
 
 }

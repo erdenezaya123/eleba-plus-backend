@@ -52,7 +52,7 @@ public class VirtualWalletController {
 		return new CommonResult(200,"success",result);
 	} 
 	
-	//转账
+	//支付
 	@PostMapping("/WalletId")
 	public CommonResult<Integer> transfer(VirtualWalletTransaction transaction, BigDecimal amount,Integer orderId) {
 		int result=virtualWalletService.transfer(transaction.getFromWalletId(), transaction.getToWalletId(), amount, orderId);
